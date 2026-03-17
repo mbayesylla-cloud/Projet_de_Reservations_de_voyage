@@ -1,0 +1,125 @@
+/* Reset CSS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Couleurs du thème */
+body {
+    background-color: rgb(255, 255, 156);
+    color: #000000; /* Noir */
+    font-family: Arial, sans-serif;
+}
+
+/* Header */
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000; /* Assure que le header reste au-dessus du contenu */
+    padding: 20px 0;
+    background-color: #00994D; /* Vert */
+    color: #fff; /* Blanc */
+}
+
+.conteneur-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%; /* Largeur complète */
+    padding: 0 20px;
+    box-sizing: border-box;
+}
+
+.logo {
+    font-size: 24px;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav li {
+    display: inline-block;
+    margin-right: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 18px;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #FFD700; /* Changement de couleur au survol */
+}
+
+/* Section principale */
+main {
+    padding: 40px 20px;
+}
+
+.section {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin-bottom: 40px;
+}
+
+h2, h3 {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+    color: #00994D;
+    margin-bottom: 20px;
+}
+
+p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #666;
+}
+
+ul {
+    margin: 20px 0;
+    padding: 0 20px;
+}
+
+li {
+    margin-bottom: 10px;
+    color: #555;
+}
+
+/* Boutons */
+.btn-login {
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: hsl(237, 70%, 45%); 
+    color: #fff; /* Blanc */
+    text-decoration: none;
+    border: 2px solid #00994D;
+    border-radius: 5px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.btn-login:hover {
+    background-color: hsl(229, 56%, 49%);
+    border-color: #007a3a;
+    color: #fff;
+}
+
+/* Footer */
+footer {
+    padding: 20px;
+    text-align: center;
+    background-color: #00994D;
+    color: #fff;
+    margin-top: 20px; /* Espace au-dessus du footer */
+}
